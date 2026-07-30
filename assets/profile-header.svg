@@ -1,0 +1,66 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wave" x1="626" y1="160" x2="1184" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="770" y1="-40" x2="1170" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2FF"/>
+      <stop offset="0.52" stop-color="#FDF2F8"/>
+      <stop offset="1" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <radialGradient id="fade" cx="0" cy="0" r="1" gradientTransform="translate(1026 156) rotate(180) scale(470 235)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.78"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#D1D5DB"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#111827" flood-opacity="0.08"/>
+    </filter>
+    <clipPath id="card">
+      <rect x="8" y="8" width="1264" height="304" rx="36"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="8" y="8" width="1264" height="304" rx="36" fill="#F7F7FB"/>
+  </g>
+
+  <g clip-path="url(#card)">
+    <rect x="8" y="8" width="1264" height="304" fill="url(#grid)" opacity="0.48"/>
+    <ellipse cx="1026" cy="156" rx="430" ry="250" fill="url(#glow)"/>
+    <ellipse cx="1026" cy="156" rx="470" ry="235" fill="url(#fade)"/>
+
+    <rect x="64" y="58" width="188" height="32" rx="16" fill="white" stroke="#E5E7EB"/>
+    <circle cx="82" cy="74" r="5" fill="#22C55E"/>
+    <text x="96" y="79" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">INCOMING @ KAIST</text>
+
+    <text x="64" y="168" fill="#111111" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="64" font-weight="800" letter-spacing="-2.5">Rui Lin</text>
+    <text x="66" y="210" fill="#6B7280" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="500">Music AI Researcher · Lipper</text>
+    <text x="66" y="254" fill="#5B5BD6" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4">REPRESENT · UNDERSTAND · GENERATE</text>
+
+    <g opacity="0.92">
+      <path d="M626 163C658 163 662 119 694 119C726 119 730 204 762 204C794 204 798 137 830 137C862 137 866 180 898 180C930 180 934 150 966 150C986 150 996 160 1008 166" stroke="url(#wave)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M626 163C658 163 662 141 694 141C726 141 730 184 762 184C794 184 798 151 830 151C862 151 866 172 898 172C930 172 934 157 966 157C986 157 996 162 1008 166" stroke="url(#wave)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+      <path d="M626 163C658 163 662 152 694 152C726 152 730 174 762 174C794 174 798 157 830 157C862 157 866 168 898 168C930 168 934 161 966 161C986 161 996 163 1008 166" stroke="url(#wave)" stroke-width="2" stroke-linecap="round" opacity="0.28"/>
+    </g>
+
+    <g fill="url(#wave)">
+      <circle cx="1024" cy="166" r="6"/>
+      <circle cx="1048" cy="151" r="5.5"/>
+      <circle cx="1072" cy="177" r="6.5"/>
+      <circle cx="1096" cy="136" r="7"/>
+      <circle cx="1120" cy="188" r="6"/>
+      <circle cx="1144" cy="158" r="5.5"/>
+      <circle cx="1168" cy="173" r="4.5"/>
+      <circle cx="1192" cy="163" r="3.5"/>
+    </g>
+
+    <text x="842" y="256" fill="#9CA3AF" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.7">CONTINUOUS → DISCRETE</text>
+  </g>
+
+  <rect x="8.5" y="8.5" width="1263" height="303" rx="35.5" stroke="#E5E7EB"/>
+</svg>
